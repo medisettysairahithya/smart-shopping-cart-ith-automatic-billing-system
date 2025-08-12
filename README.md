@@ -5,6 +5,7 @@
 //#include<SoftwareSerial.h>
 LiquidCrystal_I2C lcd(0x27, 16, 2); // Format -> (Address,Width,Height )
 
+
 //SoftwareSerial mySerial(A4,A5);
 const int ROW_NUM    = 4; // four rows
 const int COLUMN_NUM = 4; // four columns
